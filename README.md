@@ -7,8 +7,12 @@
 </p>
 
 <p align="center">
+  <a href="https://bratmunozrojas.dev">bratmunozrojas.dev</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/Brat-Munoz-Rojas">Mis proyectos</a>
+  &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/bmrds">LinkedIn</a>
-  &nbsp; → &nbsp;
+  &nbsp;·&nbsp;
   <a href="mailto:bratbrm@gmail.com">bratbrm@gmail.com</a>
 </p>
 
@@ -16,7 +20,9 @@
 
 ## Sobre mí
 
-Terminé la carrera de desarrollo de software. Me gusta explorar nuevas tecnologías y convertirlas en soluciones que la gente pueda usar.
+Soy desarrollador fullstack en Ica, Perú. Soy técnico en desarrollo de software por SENATI y estoy terminando Ingeniería de Software en la UTP. Me gusta explorar nuevas tecnologías y convertirlas en soluciones que la gente pueda usar.
+
+Mis proyectos y mi portafolio están en la organización [Brat-Munoz-Rojas](https://github.com/Brat-Munoz-Rojas).
 
 Hoy dedico la mayor parte de mi tiempo a:
 
@@ -80,6 +86,7 @@ Nuevas tecnologías
 Si tienes una idea, buscas a alguien que desarrolle software o necesitas asesoramiento, escríbeme. Intentaré responder lo antes posible.
 
 <p>
+  <a href="https://bratmunozrojas.dev"><img alt="Ver mi portafolio" src="https://img.shields.io/badge/Ver_mi_portafolio-0c0c0f?style=for-the-badge"></a>
   <a href="https://www.linkedin.com/in/bmrds"><img alt="Conectar en LinkedIn" src="https://img.shields.io/badge/Conectar_en_LinkedIn-0A66C2?style=for-the-badge"></a>
   <a href="mailto:bratbrm@gmail.com"><img alt="Enviar correo a bratbrm@gmail.com" src="https://img.shields.io/badge/Enviar_correo-8a4f0f?style=for-the-badge"></a>
 </p>

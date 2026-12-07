@@ -13,7 +13,7 @@
   &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/bmrds">LinkedIn</a>
   &nbsp;·&nbsp;
-  <a href="mailto:bratbrm@gmail.com">bratbrm@gmail.com</a>
+  <a href="mailto:contacto@bratmunozrojas.dev">contacto@bratmunozrojas.dev</a>
 </p>
 
 ---
@@ -88,7 +88,7 @@ Si tienes una idea, buscas a alguien que desarrolle software o necesitas asesora
 <p>
   <a href="https://bratmunozrojas.dev"><img alt="Ver mi portafolio" src="https://img.shields.io/badge/Ver_mi_portafolio-0c0c0f?style=for-the-badge"></a>
   <a href="https://www.linkedin.com/in/bmrds"><img alt="Conectar en LinkedIn" src="https://img.shields.io/badge/Conectar_en_LinkedIn-0A66C2?style=for-the-badge"></a>
-  <a href="mailto:bratbrm@gmail.com"><img alt="Enviar correo a bratbrm@gmail.com" src="https://img.shields.io/badge/Enviar_correo-8a4f0f?style=for-the-badge"></a>
+  <a href="mailto:contacto@bratmunozrojas.dev"><img alt="Enviar correo a contacto@bratmunozrojas.dev" src="https://img.shields.io/badge/Enviar_correo-8a4f0f?style=for-the-badge"></a>
 </p>
 
 ---
